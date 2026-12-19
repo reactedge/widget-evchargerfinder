@@ -1,7 +1,29 @@
 {
   "id": "evchargerfinder",
   "widget": "evchargerfinder",
-  "description": "Find nearby UK EV charging stations by postcode, radius, connector, charging speed and operational status.",
+  "description": "Help electric vehicle drivers discover nearby UK charging stations using postcode, search radius, connector type, charging speed and operational status, with interactive map and list views.",
+  "useCases": [
+    "Allow visitors to search for charging stations using a UK postcode.",
+    "Allow visitors to select a search radius of 5, 10, 25 or 50 kilometres.",
+    "Indicate when a charging station search is in progress.",
+    "Display matching charging stations on an interactive OpenStreetMap.",
+    "Centre the map on the geographical location returned by the search service.",
+    "Display matching charging stations in a list alongside the map.",
+    "Indicate the number of charging stations matching the current search and filters.",
+    "Allow visitors to filter charging stations by connector type.",
+    "Allow visitors to filter charging stations by charging speed.",
+    "Allow visitors to restrict results to stations reported as operational.",
+    "Allow visitors to combine connector type, charging speed and operational status filters.",
+    "Update the map markers and results list whenever visitors change their filters.",
+    "Allow visitors to select a charging station from either the map or the results list and highlight it in both views.",
+    "Display each station's name, address, distance and reported operational status.",
+    "Display the connector types, charging power and number of charging points when available.",
+    "Allow visitors to open the search area in OpenStreetMap.",
+    "Inform visitors when their postcode is invalid.",
+    "Inform visitors when no charging stations match their search or selected filters.",
+    "Inform visitors when the charging station service is unavailable and allow them to retry.",
+    "Display translated interface labels when translations are provided in the contract."
+  ],
   "signals": {
     "consumes": [],
     "emits": []
