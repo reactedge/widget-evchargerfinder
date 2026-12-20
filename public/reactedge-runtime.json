@@ -1,8 +1,20 @@
 {
   "integrations": {
-    "evchargerfinderApi": {
-      "api": "http://localhost:4182"
+    "magentoGraphql": {
+      "api": "http://localhost:3000/graphql"
+    },
+    "intentApi": {
+      "baseUrl": "http://localhost:8000"
+    },
+    "googleMaps": {
+      "apiKey": "AIzaSyBXDMg2bxjoLBCi7HwS_3WyHpYYOcjX3iY",
+      "placeId": "ChIJF3wtymMX1I0RlV-deLj6JSE"
+    },
+    "cloudflare": {
+      "siteKey": "0x4AAAAAACIE8OqQC3iwDaZh"
     }
   },
-  "context": {}
+  "context": {
+    "storeCode": "scsolar"
+  }
 }
