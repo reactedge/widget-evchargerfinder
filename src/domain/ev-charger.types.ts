@@ -1,3 +1,7 @@
+import type { ResolvedWidgetConfig } from "../bootstrap/config/Config.ts";
+import type { SchemaWidgetConfig } from "../bootstrap/config/ConfigSchema.ts";
+import type { SchemaRuntimeConfig } from "../bootstrap/config/ConfigSchemaRuntime.ts";
+
 export type LatLng = { readonly lat: number; readonly lng: number };
 
 export interface Connector {
@@ -17,22 +21,11 @@ export interface ChargingStation {
   readonly distanceKm: number;
 }
 
-export interface EVChargerFinderDataConfig {
-  readonly defaultCenter: LatLng;
-  readonly zoom: number;
-}
-
-export interface EVChargerFinderConfig {
-  readonly data: EVChargerFinderDataConfig;
-  readonly integrations: {
-    readonly evchargerfinderApi: { readonly api: string };
-  };
-  readonly translations?: Record<string, string>;
-}
-
-export type TranslationsConfig = Record<string, string> | undefined;
-export type ReactEdgeRuntimeConfig = { readonly integrations?: Record<string, never> };
-export type ReactEdgeRuntimeIntegrations = Record<string, never>;
+export type EVChargerFinderDataConfig = SchemaWidgetConfig["data"];
+export type EVChargerFinderConfig = ResolvedWidgetConfig;
+export type TranslationsConfig = SchemaWidgetConfig["translations"];
+export type ReactEdgeRuntimeConfig = SchemaRuntimeConfig;
+export type ReactEdgeRuntimeIntegrations = SchemaRuntimeConfig["integrations"];
 export type DistanceUnit = "km";
 export interface DistanceOption { readonly value: number; readonly label: string }
 export const BASE_RADIUS_KM = [5, 10, 25, 50] as const;

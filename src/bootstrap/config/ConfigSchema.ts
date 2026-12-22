@@ -6,7 +6,7 @@ export const WidgetConfigSchema = z.object({
     defaultCenter: coordinate.default({ lat: 52.3555, lng: -1.1743 }),
     zoom: z.number().int().min(1).max(20).default(6),
   }).default({ defaultCenter: { lat: 52.3555, lng: -1.1743 }, zoom: 6 }),
-  integration: z.object({ requires: z.array(z.string()).optional() }).optional(),
+  integration: z.object({ requires: z.array(z.literal("evchargerfinderApi")).length(1) }),
   translations: z.record(z.string(), z.string()).optional(),
 }).strict();
 
